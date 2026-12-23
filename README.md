@@ -38,8 +38,7 @@ Today I design **SlothVet**, a set of AI assistants for veterinary clinics, at W
 ## Tools for other designers
 
 <p align="center">
-  <a href="https://www.figma.com/community/plugin/1687960342520583098"><img src="assets/card-dod-lint.webp" width="49%" alt="DoD Lint: the plugin's panel, listing hard-coded values with the variable that would fix each one."></a>
-  <a href="https://www.figma.com/community/widget/1687376763274373878"><img src="assets/card-hush-jar.webp" width="49%" alt="Hush Jar: a jar holding 14 anonymous ideas that answer the question What could we improve?"></a>
+  <a href="https://www.figma.com/community/plugin/1687960342520583098"><img src="assets/card-dod-lint.webp" width="50%" alt="DoD Lint: the plugin's panel, listing hard-coded values with the variable that would fix each one."></a><a href="https://www.figma.com/community/widget/1687376763274373878"><img src="assets/card-hush-jar.webp" width="50%" alt="Hush Jar: a jar holding 14 anonymous ideas that answer the question What could we improve?"></a>
 </p>
 
 **DoD Lint** is a Figma plugin that checks a design system against its Definition of Done: 15 checks, safe fixes and a Markdown report.<br>
