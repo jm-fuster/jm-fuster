@@ -30,7 +30,7 @@ Today I design **SlothVet**, a set of AI assistants for veterinary clinics, at W
 
 <br>
 
-<a href="https://fillgood.jorgemolinafuster.com"><img src="assets/card-fillgood.webp" width="100%" alt="Fill Good: one pantry for the whole house. Three phone screens in Spanish, with the pantry, what is about to expire and the price history of a product."></a>
+<a href="https://fillgood.jorgemolinafuster.com"><img src="assets/card-fillgood-v2.webp" width="100%" alt="Fill Good: one pantry for the whole house. A shopping list, in Spanish, where each product is a drawing that fills up once it is in the cart, and so does the measuring jug behind it."></a>
 
 **Fill Good** keeps the pantry, the shopping list, the receipts and the week's menus of a whole household. My own product, in production.<br>
 [Open the app](https://fillgood.jorgemolinafuster.com) · [Code](https://github.com/jm-fuster/fill-good)
