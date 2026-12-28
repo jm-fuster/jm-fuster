@@ -19,7 +19,7 @@ Today I design **SlothVet**, a set of AI assistants for veterinary clinics, at W
 <a href="https://jorgemolinafuster.com/work/pickpal"><img src="assets/card-pickpal.webp" width="100%" alt="PickPal: gifts that fit the person. The app's gift ideas, each with a photo and a price range, next to the profile of the person they are for."></a>
 
 **PickPal** reminds you before the date and suggests the gift. My own product, live with a waitlist.<br>
-[Open the app](https://pickpal.jorgemolinafuster.com) · [Case study](https://jorgemolinafuster.com/work/pickpal) · [Design system](https://www.figma.com/design/4hQt4BnsEluKsYk5qbKkCz/PickPal?node-id=255-2523) · [Code](https://github.com/jm-fuster/PickPal)
+[Open the app](https://pickpal.jorgemolinafuster.com) · [Case study](https://jorgemolinafuster.com/work/pickpal) · [Design system](https://www.figma.com/design/4hQt4BnsEluKsYk5qbKkCz/PickPal?node-id=34-854) · [Code](https://github.com/jm-fuster/PickPal)
 
 <br>
 
