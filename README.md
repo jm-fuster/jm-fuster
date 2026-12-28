@@ -19,7 +19,7 @@ Today I design **SlothVet**, a set of AI assistants for veterinary clinics, at W
 <a href="https://jorgemolinafuster.com/work/pickpal"><img src="assets/card-pickpal.webp" width="100%" alt="PickPal: gifts that fit the person. The app's gift ideas, each with a photo and a price range, next to the profile of the person they are for."></a>
 
 **PickPal** reminds you before the date and suggests the gift. My own product, live with a waitlist.<br>
-[Open the app](https://pickpal.jorgemolinafuster.com) · [Case study](https://jorgemolinafuster.com/work/pickpal) · [Design system](https://www.figma.com/community/file/1680278814366911639) · [Code](https://github.com/jm-fuster/PickPal)
+[Open the app](https://pickpal.jorgemolinafuster.com) · [Case study](https://jorgemolinafuster.com/work/pickpal) · [Design system](https://www.figma.com/design/4hQt4BnsEluKsYk5qbKkCz/PickPal?node-id=255-2523) · [Code](https://github.com/jm-fuster/PickPal)
 
 <br>
 
@@ -61,7 +61,7 @@ The moon up there isn't a photo, and neither is the alien below. Both come from 
 
 **Research.** Discovery interviews inside real clinics, recordings of real appointments, surveys, tree testing, heuristic evaluation, think-aloud tests with SUS. Field research is the part I refuse to delegate.
 
-**Design systems in Figma.** Variables with modes, semantic tokens by alias, component sets with variants and states, tokens exported to code. Five of mine are published on [Figma Community](https://www.figma.com/@jm_fuster), with the files open so you can take them apart.
+**Design systems in Figma.** Variables with modes, semantic tokens by alias, component sets with variants and states, tokens exported to code. Four of mine are published on [Figma Community](https://www.figma.com/@jm_fuster), with the files open so you can take them apart.
 
 **Accessibility.** WCAG 2.2 AA is the floor, not the finish line. When contrast and aesthetics disagree, contrast wins.
 
