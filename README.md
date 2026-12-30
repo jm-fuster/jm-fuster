@@ -38,10 +38,10 @@ Today I design **SlothVet**, a set of AI assistants for veterinary clinics, at W
 ## Tools for other designers
 
 <p align="center">
-  <a href="https://www.figma.com/community/plugin/1687960342520583098"><img src="assets/card-dod-lint.webp" width="50%" alt="DoD Lint: the plugin's panel, listing hard-coded values with the variable that would fix each one."></a><a href="https://www.figma.com/community/widget/1687376763274373878"><img src="assets/card-hush-jar.webp" width="50%" alt="Hush Jar: a jar holding 14 anonymous ideas that answer the question What could we improve?"></a>
+  <a href="https://www.figma.com/community/plugin/1687960342520583098"><img src="assets/card-dod-lint-v2.webp" width="50%" alt="DoD Lint: your design system has lint. A ball of lint with uneven eyes stands in for the o of the name and another one peers at the plugin's panel, which lists hard-coded values with the variable that would fix each one."></a><a href="https://www.figma.com/community/widget/1687376763274373878"><img src="assets/card-hush-jar-v2.webp" width="50%" alt="Hush Jar: everyone writes in private, ideas come out anonymous. A frosted glass jar with a cork lid, full of folded coloured notes, with the question What could we improve? written on its label."></a>
 </p>
 
-**DoD Lint** is a Figma plugin that checks a design system against its Definition of Done: 15 checks, safe fixes and a Markdown report.<br>
+**DoD Lint** is a Figma plugin that checks a design system against its Definition of Done: 16 checks, safe fixes and a Markdown report.<br>
 [Get it on Figma](https://www.figma.com/community/plugin/1687960342520583098) · [Code](https://github.com/jm-fuster/dod-lint)
 
 **Hush Jar** is a FigJam widget for retros and brainstorms where everyone writes in private and ideas come out anonymous.<br>
