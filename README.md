@@ -16,6 +16,13 @@ Today I design **SlothVet**, a set of AI assistants for veterinary clinics, at W
 
 ## Selected work
 
+<a href="https://jorgemolinafuster.com/work/fill-good"><img src="assets/card-fillgood-v2.webp" width="100%" alt="Fill Good: one pantry for the whole house. A shopping list, in Spanish, where each product is a drawing that fills up once it is in the cart, and so does the measuring jug behind it."></a>
+
+**Fill Good** keeps the pantry and the shopping list. AI reads the receipts and suggests the week's menus. My own product, in production.<br>
+[Open the app](https://fillgood.jorgemolinafuster.com) · [Case study](https://jorgemolinafuster.com/work/fill-good) · [Design system](https://www.figma.com/design/SLWgxRCAyTu2AkZwxPJuh0/Fill-Good?node-id=5-241) · [Code](https://github.com/jm-fuster/fill-good)
+
+<br>
+
 <a href="https://jorgemolinafuster.com/work/pickpal"><img src="assets/card-pickpal.webp" width="100%" alt="PickPal: gifts that fit the person. The app's gift ideas, each with a photo and a price range, next to the profile of the person they are for."></a>
 
 **PickPal** reminds you before the date and suggests the gift. My own product, live with a waitlist.<br>
@@ -28,24 +35,18 @@ Today I design **SlothVet**, a set of AI assistants for veterinary clinics, at W
 **FlySplit** is a concept for sharing the cost of non-commercial flights. Master's thesis, highest distinction.<br>
 [Case study](https://jorgemolinafuster.com/work/flysplit-flight-sharing) · [Design system](https://www.figma.com/community/file/1677753839261033635)
 
-<br>
-
-<a href="https://fillgood.jorgemolinafuster.com"><img src="assets/card-fillgood-v2.webp" width="100%" alt="Fill Good: one pantry for the whole house. A shopping list, in Spanish, where each product is a drawing that fills up once it is in the cart, and so does the measuring jug behind it."></a>
-
-**Fill Good** keeps the pantry, the shopping list, the receipts and the week's menus of a whole household. My own product, in production.<br>
-[Open the app](https://fillgood.jorgemolinafuster.com) · [Code](https://github.com/jm-fuster/fill-good)
-
 ## Tools for other designers
 
 <p align="center">
   <a href="https://www.figma.com/community/plugin/1687960342520583098"><img src="assets/card-dod-lint-v2.webp" width="50%" alt="DoD Lint: your design system has lint. A ball of lint with uneven eyes stands in for the o of the name and another one peers at the plugin's panel, which lists hard-coded values with the variable that would fix each one."></a><a href="https://www.figma.com/community/widget/1687376763274373878"><img src="assets/card-hush-jar-v2.webp" width="50%" alt="Hush Jar: everyone writes in private, ideas come out anonymous. A frosted glass jar with a cork lid, full of folded coloured notes, with the question What could we improve? written on its label."></a>
 </p>
 
-**DoD Lint** is a Figma plugin that checks a design system against its Definition of Done: 16 checks, safe fixes and a Markdown report.<br>
-[Get it on Figma](https://www.figma.com/community/plugin/1687960342520583098) · [Code](https://github.com/jm-fuster/dod-lint)
-
-**Hush Jar** is a FigJam widget for retros and brainstorms where everyone writes in private and ideas come out anonymous.<br>
-[Get it on Figma](https://www.figma.com/community/widget/1687376763274373878) · [Code](https://github.com/jm-fuster/hush-jar)
+<!-- The gap keeps each caption under its card. Below 1012px it takes a whole line, so one goes under the other. -->
+<p align="center">
+  <b>DoD Lint</b> · <a href="https://www.figma.com/community/plugin/1687960342520583098">Figma plugin</a> · <a href="https://github.com/jm-fuster/dod-lint">Code</a>
+  <picture><source media="(max-width: 1011px)" srcset="assets/gap.svg" width="100%" height="1"><img src="assets/gap.svg" width="25%" height="1" alt=""></picture>
+  <b>Hush Jar</b> · <a href="https://www.figma.com/community/widget/1687376763274373878">FigJam widget</a> · <a href="https://github.com/jm-fuster/hush-jar">Code</a>
+</p>
 
 ## How I build
 
